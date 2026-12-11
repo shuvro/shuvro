@@ -4,7 +4,7 @@
 
 <br/>
 
-**Senior Software Engineer | AI & Backend Architect | 9+ Years**
+**Senior Software Engineer | AI & Backend Architect | 10+ Years**
 
 I build AI-powered backend systems and agentic architectures at scale.<br/>
 LLMs, RAG, MCP — paired with robust, high-availability infrastructure.
